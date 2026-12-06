@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-theme="light">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8MYSPBKZ6K"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8MYSPBKZ6K');</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>העברת שיחה מהבוט לבעל העסק: מתי הבוט צריך לעצור ואיך חוזרים לשיחה | MYBOT247</title>
+<meta name="description" content="מתי עדיף שהבוט יעצור ויעביר את השיחה אליכם, איך תדעו שלקוח מחכה לכם, ומה קורה בשיחה אחרי שנכנסתם: מדריך קצר לעסקים קטנים בוואטסאפ.">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@400;700&family=Secular+One&display=swap">
+<style>
+:root{--ground:#F0F5F2;--surface:#FFFFFF;--ink:#0F2A22;--muted:#4A6259;--line:#D5E2DC;--accent-text:#0B6E5F;--signal:#128C7E;--display:"Secular One","Rubik","Arial Hebrew",system-ui,sans-serif;--body:"IBM Plex Sans Hebrew","Arial Hebrew","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;margin:0}
+a{color:var(--accent-text)}.wrap{max-width:900px;margin-inline:auto;padding-inline:16px}
+header{border-bottom:1px solid var(--line);background:var(--surface)}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:14px}
+.logo{font-family:var(--display);font-size:1.6rem;text-decoration:none;color:var(--ink);direction:ltr;display:inline-flex;align-items:center;gap:.35em}.logo b{color:var(--signal);font-weight:400}.logo img{width:1.15em;height:1.15em}
+.back{font-size:.95rem;font-weight:700;text-decoration:none;color:var(--muted);padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:#fff}
+main{padding-block:36px 64px}
+.eyebrow{font-weight:700;font-size:.85rem;letter-spacing:.04em;margin:0 0 6px}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.2;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 28px;max-width:34em}
+h2{font-family:var(--display);font-weight:400;font-size:1.3rem;margin:34px 0 12px;display:flex;align-items:center;gap:10px}
+h2 .n{background:var(--accent-soft,#E3F6EA);color:#0B7F43;font-family:var(--body);font-weight:700;font-size:.85rem;border-radius:999px;padding:2px 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.g{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px;text-decoration:none;color:var(--ink);box-shadow:0 8px 22px -18px rgba(15,39,30,.45);transition:transform .15s,border-color .15s}
+.g:hover{transform:translateY(-2px);border-color:#25D366}
+.th{position:relative;flex:none;width:64px;height:112px;border-radius:10px;overflow:hidden;background:#0F271E}.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th::after{content:"";position:absolute;inset:0;margin:auto;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230B7F43' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") center/18px no-repeat}
+.g b{display:block;font-size:1.05rem;line-height:1.3}.g span{display:block;color:var(--muted);font-size:.92rem;line-height:1.4;margin-top:2px}
+.g small{display:inline-block;margin-top:6px;font-size:.8rem;font-weight:700;color:#0B7F43;background:#E3F6EA;border-radius:999px;padding:1px 10px;direction:ltr}
+.help{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:linear-gradient(135deg,#FFE680 0%,#FFF6CF 100%);border-radius:18px;padding:20px 22px}
+.help p{margin:0;font-weight:700;font-size:1.1rem}.help p span{display:block;font-weight:400;font-size:.95rem;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:14px;background:#25D366;color:#06281A;font-weight:700;text-decoration:none;box-shadow:0 10px 22px -10px rgba(11,127,67,.6)}
+.btn.ghost{background:#fff;border:1.5px solid #25D366;color:#0B7F43;box-shadow:none}
+.player{display:flex;flex-direction:column;align-items:center;gap:18px}
+video{width:min(100%,calc((100svh - 190px)*9/16),380px);min-width:230px;aspect-ratio:9/16;border-radius:20px;background:#000;box-shadow:0 18px 40px -22px rgba(15,39,30,.6);display:block}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;width:100%;max-width:420px}.row .btn{flex:1 1 170px}
+.crumb{font-size:.9rem;color:var(--muted);margin:0 0 14px}.crumb a{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-block:24px;color:var(--muted);font-size:.9rem}footer nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:8px}
+</style>
+<style>
+article h2{margin:34px 0 10px}article p,article li{max-width:40em}article ol,article ul{padding-inline-start:1.3em}
+.answer{background:#E3F6EA;border-inline-start:5px solid #25D366;border-radius:12px;padding:14px 18px;margin:0 0 26px;font-size:1.08rem;max-width:40em}
+.meta{color:var(--muted);font-size:.9rem;margin:0 0 20px}
+table{border-collapse:collapse;width:100%;margin:14px 0 22px;background:#fff;font-size:.95rem}th,td{border:1px solid var(--line);padding:8px 10px;text-align:right;vertical-align:top}th{background:#E3F6EA}
+.tblwrap{overflow-x:auto}details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0;max-width:40em}summary{font-weight:700;cursor:pointer}
+.cta{margin:34px 0;display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:linear-gradient(135deg,#FFE680 0%,#FFF6CF 100%);border-radius:18px;padding:20px 22px}.cta p{margin:0;font-weight:700;flex:1 1 260px}
+.related{margin-top:30px}.related a{display:block;margin:6px 0}
+</style>
+<link rel="canonical" href="https://mybot247.com/blog/whatsapp-bot-handoff-to-owner/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="MYBOT247"><meta property="og:locale" content="he_IL">
+<meta property="og:url" content="https://mybot247.com/blog/whatsapp-bot-handoff-to-owner/"><meta property="og:title" content="העברת שיחה מהבוט לבעל העסק: מתי הבוט צריך לעצור ואיך חוזרים לשיחה | MYBOT247"><meta property="og:description" content="מתי עדיף שהבוט יעצור ויעביר את השיחה אליכם, איך תדעו שלקוח מחכה לכם, ומה קורה בשיחה אחרי שנכנסתם: מדריך קצר לעסקים קטנים בוואטסאפ."><meta property="og:image" content="https://mybot247.com/og/og-he.jpg"><meta name="theme-color" content="#25D366">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "העברת שיחה מהבוט לבעל העסק: מתי הבוט צריך לעצור ואיך חוזרים לשיחה", "description": "מתי עדיף שהבוט יעצור ויעביר את השיחה אליכם, איך תדעו שלקוח מחכה לכם, ומה קורה בשיחה אחרי שנכנסתם: מדריך קצר לעסקים קטנים בוואטסאפ.", "inLanguage": "he", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "mainEntityOfPage": "https://mybot247.com/blog/whatsapp-bot-handoff-to-owner/", "author": {"@type": "Organization", "name": "MYBOT247"}, "publisher": {"@type": "Organization", "name": "MYBOT247"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "האם הבוט ממשיך לענות אחרי שנכנסתי לשיחה?", "acceptedAnswer": {"@type": "Answer", "text": "לא. ב-MYBOT247 העוזר מפסיק לענות כשבעל העסק נכנס לשיחה. ההתנהגות ניתנת לשינוי בעורך הבוט."}}, {"@type": "Question", "name": "איך אדע שהלקוח ביקש אדם?", "acceptedAnswer": {"@type": "Answer", "text": "הגדירו בעורך הבוט מתי להעביר, ובדקו את השיחות או את לוח הפניות בפאנל. מומלץ לקבוע שעה קבועה ביום לבדיקה."}}, {"@type": "Question", "name": "האם כדאי שהבוט יעביר כל שאלה?", "acceptedAnswer": {"@type": "Answer", "text": "לא. כדי לחסוך זמן הבוט צריך לענות על שאלות חוזרות כמו מחיר, שעות ומיקום, ולהעביר רק מה שדורש אתכם."}}, {"@type": "Question", "name": "מה אם אני לא זמין כשהבוט מעביר?", "acceptedAnswer": {"@type": "Answer", "text": "כתבו בהודעת ההעברה מתי תחזרו, והבטיחו רק זמן שתוכלו לעמוד בו."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MYBOT247", "item": "https://mybot247.com/"}, {"@type": "ListItem", "position": 2, "name": "מאמרים", "item": "https://mybot247.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "העברת שיחה מהבוט לבעל העסק: מתי הבוט צריך לעצור ואיך חוזרים לשיחה", "item": "https://mybot247.com/blog/whatsapp-bot-handoff-to-owner/"}]}</script>
+</head>
+<body>
+
+<header><div class="wrap"><a class="logo" href="/"><span>MYBOT<b>247</b></span><img src="/favicon.svg" alt="" width="28" height="28"></a><a class="back" href="/">חזרה לאתר</a></div></header>
+<main><div class="wrap"><article>
+<p class="crumb"><a href="/blog/">מאמרים</a> › העברת שיחה מהבוט לבעל העסק: מתי הבוט צריך לעצור ואיך חוזרים לשיחה</p>
+<h1>העברת שיחה מהבוט לבעל העסק: מתי הבוט צריך לעצור ואיך חוזרים לשיחה</h1>
+<p class="meta">מאת צוות MYBOT247 · עודכן ב-06.12.2026</p>
+<p class="answer">בוט טוב לא מנסה לענות על הכול. הוא עונה על השאלות החוזרות ואוסף פרטים, ומעביר אליכם כשהלקוח כועס, שואל משהו מחוץ למה שהגדרתם, או מוכן לסגור. ב-MYBOT247 העוזר הדיגיטלי מפסיק לענות לבד ברגע שאתם נכנסים לשיחה, כך שלקוח לא מקבל שתי תשובות סותרות.</p>
+<h2>מתי הבוט צריך להעביר אליכם</h2>
+<table><tr><th>מצב</th><th>למה עדיף אתם</th></tr>
+<tr><td>לקוח כועס או מתלונן</td><td>צריך אדם שמקשיב ומתנצל, לא תשובה אוטומטית</td></tr>
+<tr><td>שאלה שלא הגדרתם לה תשובה</td><td>עדיף לא לנחש מחיר, זמן או הבטחה</td></tr>
+<tr><td>הצעת מחיר מותאמת</td><td>דורשת שיקול דעת שלכם</td></tr>
+<tr><td>לקוח קבוע או מקרה רגיש</td><td>מגיע לו יחס אישי</td></tr>
+<tr><td>לקוח שמוכן לסגור</td><td>הסגירה נעשית טוב יותר בשיחה אישית</td></tr></table>
+<h2>איך תדעו שמישהו מחכה לכם</h2>
+<p>הבעיה הנפוצה היא שהבוט העביר, אבל אתם לא שמתם לב. כדי שזה לא יקרה, החליטו מראש איפה תראו את זה: בשיחות בוואטסאפ עצמן, או בלוח הפניות בפאנל. קבעו לעצמכם זמן תגובה סביר, למשל עד סוף אותו יום עבודה, וכתבו אותו ללקוח בהודעה האחרונה של הבוט ("קיבלתי, חוזר אליך היום").</p>
+<h2>מה קורה כשנכנסים לשיחה</h2>
+<p>ב-MYBOT247 העוזר מפסיק לענות כשאתם נכנסים לשיחה. כלומר אין צורך לכבות אותו ידנית, והלקוח מדבר עם אדם אחד. אפשר לשנות את ההתנהגות בעורך הבוט. העוזר גם לא עונה לאנשי קשר ששמרתם ולקבוצות.</p>
+<h2>איך כותבים הודעת העברה טובה</h2>
+<ol>
+<li><b>אומרים</b> ללקוח שהעניין עובר אליכם, בלי להתנצל יותר מדי.</li>
+<li><b>מציינים</b> מתי יחזרו אליו, בלי להבטיח שעה מדויקת אם אינכם בטוחים.</li>
+<li><b>מסכמים</b> את מה שנאסף: שם, נושא הפנייה ופרטים שמסר, כדי שלא יצטרך לחזור על עצמו.</li>
+<li><b>מציעים</b> דרך לעניינים דחופים, אם יש כזו.</li>
+</ol>
+<h2>טעויות נפוצות</h2>
+<ul>
+<li>בוט שממשיך להתווכח עם לקוח מתוסכל במקום להעביר.</li>
+<li>העברה בלי סיכום, כך שהלקוח נשאל שוב את אותן שאלות.</li>
+<li>הבטחת זמן תגובה שלא מקיימים.</li>
+<li>העברה של כל פנייה, מה שמבטל את החיסכון בזמן.</li>
+</ul>
+<h2>דוגמה: מכון יופי ועסק שירות</h2>
+<p>לקוחה כותבת למכון: "מה המחיר של טיפול פנים?". הבוט עונה מיד לפי מה שהגדרתם. אחר כך היא כותבת: "הטיפול שעשיתי אצלכם בשבוע שעבר השאיר לי אדמומיות". זו שאלה שלא מתאימה לתשובה אוטומטית. כאן הבוט צריך לתת הודעה קצרה ("מעביר את זה לבעלת המכון, תחזור אליך היום") ולהפסיק לענות. הדוגמה כללית ואינה מקרה אמיתי של לקוח.</p>
+<h2>איך מחליטים מה הבוט לא עונה</h2>
+<p>רשמו שבוע אחד את כל השאלות שהלקוחות שואלים. כל שאלה שחוזרת ויש לה תשובה קבועה, כמו שעות, כתובת ומחיר בסיס, שייכת לבוט. כל שאלה שהתשובה עליה תלויה בלקוח, במקרה או במצב רוח, שייכת לכם. אחרי שבועיים בדקו מה עבר אליכם ועדכנו את הגדרות העוזר: אם אותה שאלה חוזרת, אפשר להוסיף לה תשובה קבועה.</p>
+<h2>והלילה והסופ"ש?</h2>
+<p>אם הבוט מעביר אליכם בשעה שאתם לא עובדים, הלקוח צריך לדעת מתי תחזרו. כתבו את זה בהודעה, ואל תיכנסו לשיחות בשעות שהחלטתם לנוח. עוד על הנושא במאמר על <a href="/blog/whatsapp-after-hours-shabbat/">מענה בשעות סגורות ובשבת</a>.</p>
+<h2>כמה זה עולה</h2>
+<p>העברת השיחה אליכם היא חלק מהעוזר ואינה עולה בנפרד. הקמה בחינם והחודש הראשון חינם, בלי כרטיס אשראי. אחר כך 99 ₪ לחודש, או 149 ₪ עם יומן וקביעת תורים, לא כולל מע"מ, בלי התחייבות.</p>
+<div class="cta"><p>עוזר שעונה על הפשוט ומעביר אליכם את החשוב.</p><a class="btn" href="https://bot.mybot247.com/start/v2?src=blog_handoff">ליצירת הבוט שלי, בחינם</a><a class="btn ghost" href="/demo/">לדמו החינמי</a></div>
+<h2>שאלות ותשובות</h2>
+<details><summary>האם הבוט ממשיך לענות אחרי שנכנסתי לשיחה?</summary><p>לא. ב-MYBOT247 העוזר מפסיק לענות כשבעל העסק נכנס לשיחה. ההתנהגות ניתנת לשינוי בעורך הבוט.</p></details><details><summary>איך אדע שהלקוח ביקש אדם?</summary><p>הגדירו בעורך הבוט מתי להעביר, ובדקו את השיחות או את לוח הפניות בפאנל. מומלץ לקבוע שעה קבועה ביום לבדיקה.</p></details><details><summary>האם כדאי שהבוט יעביר כל שאלה?</summary><p>לא. כדי לחסוך זמן הבוט צריך לענות על שאלות חוזרות כמו מחיר, שעות ומיקום, ולהעביר רק מה שדורש אתכם.</p></details><details><summary>מה אם אני לא זמין כשהבוט מעביר?</summary><p>כתבו בהודעת ההעברה מתי תחזרו, והבטיחו רק זמן שתוכלו לעמוד בו.</p></details>
+<div class="related"><h2>עוד מאמרים</h2><a href="/blog/whatsapp-business-multiple-employees/">וואטסאפ עסקי עם כמה עובדים</a><a href="/blog/whatsapp-missed-messages/">הודעות שפוספסו בוואטסאפ</a><a href="/blog/whatsapp-bot-vs-answering-service/">בוט מול שירות מענה</a></div>
+</article></div></main>
+<footer><div class="wrap"><nav><a href="/blog/">מאמרים</a><a href="/help/">מדריכים</a><a href="/privacy.html">מדיניות פרטיות</a><a href="/terms.html">תנאי שימוש</a><a href="/data-deletion.html">מחיקת נתונים</a><a href="/">חזרה לאתר</a></nav><div>© 2026 MYBOT247 · ריינט מדיה בע"מ (RYNET MEDIA LTD), ח.פ. 513973107, מצדה 7, תל אביב-יפו</div></div></footer>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href*='bot.mybot247.com/start'],a[href*='wa.me/'],a[href*='api.whatsapp.com']");if(!a||typeof gtag!=="function")return;var w=/wa\.me|whatsapp\.com/.test(a.href);gtag("event",w?"whatsapp_click":"start_builder_click",{link_url:a.href,page_path:location.pathname,transport_type:"beacon"});});</script>
+</body></html>

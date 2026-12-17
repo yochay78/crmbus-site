@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-theme="light">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8MYSPBKZ6K"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8MYSPBKZ6K');</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בוט וואטסאפ למורי נהיגה: איך לא מפספסים תלמידים ושיעורים כשאתם על ההגה | MYBOT247</title>
+<meta name="description" content="מורה נהיגה לא יכול לענות להודעות באמצע שיעור. איך מסדרים מענה אוטומטי בוואטסאפ: שאלות סינון, תיאום שיעורים, תזכורות והעברת פנייה מסודרת אליכם.">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@400;700&family=Secular+One&display=swap">
+<style>
+:root{--ground:#F0F5F2;--surface:#FFFFFF;--ink:#0F2A22;--muted:#4A6259;--line:#D5E2DC;--accent-text:#0B6E5F;--signal:#128C7E;--display:"Secular One","Rubik","Arial Hebrew",system-ui,sans-serif;--body:"IBM Plex Sans Hebrew","Arial Hebrew","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;margin:0}
+a{color:var(--accent-text)}.wrap{max-width:900px;margin-inline:auto;padding-inline:16px}
+header{border-bottom:1px solid var(--line);background:var(--surface)}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:14px}
+.logo{font-family:var(--display);font-size:1.6rem;text-decoration:none;color:var(--ink);direction:ltr;display:inline-flex;align-items:center;gap:.35em}.logo b{color:var(--signal);font-weight:400}.logo img{width:1.15em;height:1.15em}
+.back{font-size:.95rem;font-weight:700;text-decoration:none;color:var(--muted);padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:#fff}
+main{padding-block:36px 64px}
+.eyebrow{font-weight:700;font-size:.85rem;letter-spacing:.04em;margin:0 0 6px}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.2;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 28px;max-width:34em}
+h2{font-family:var(--display);font-weight:400;font-size:1.3rem;margin:34px 0 12px;display:flex;align-items:center;gap:10px}
+h2 .n{background:var(--accent-soft,#E3F6EA);color:#0B7F43;font-family:var(--body);font-weight:700;font-size:.85rem;border-radius:999px;padding:2px 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.g{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px;text-decoration:none;color:var(--ink);box-shadow:0 8px 22px -18px rgba(15,39,30,.45);transition:transform .15s,border-color .15s}
+.g:hover{transform:translateY(-2px);border-color:#25D366}
+.th{position:relative;flex:none;width:64px;height:112px;border-radius:10px;overflow:hidden;background:#0F271E}.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th::after{content:"";position:absolute;inset:0;margin:auto;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230B7F43' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") center/18px no-repeat}
+.g b{display:block;font-size:1.05rem;line-height:1.3}.g span{display:block;color:var(--muted);font-size:.92rem;line-height:1.4;margin-top:2px}
+.g small{display:inline-block;margin-top:6px;font-size:.8rem;font-weight:700;color:#0B7F43;background:#E3F6EA;border-radius:999px;padding:1px 10px;direction:ltr}
+.help{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:linear-gradient(135deg,#FFE680 0%,#FFF6CF 100%);border-radius:18px;padding:20px 22px}
+.help p{margin:0;font-weight:700;font-size:1.1rem}.help p span{display:block;font-weight:400;font-size:.95rem;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:14px;background:#25D366;color:#06281A;font-weight:700;text-decoration:none;box-shadow:0 10px 22px -10px rgba(11,127,67,.6)}
+.btn.ghost{background:#fff;border:1.5px solid #25D366;color:#0B7F43;box-shadow:none}
+.player{display:flex;flex-direction:column;align-items:center;gap:18px}
+video{width:min(100%,calc((100svh - 190px)*9/16),380px);min-width:230px;aspect-ratio:9/16;border-radius:20px;background:#000;box-shadow:0 18px 40px -22px rgba(15,39,30,.6);display:block}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;width:100%;max-width:420px}.row .btn{flex:1 1 170px}
+.crumb{font-size:.9rem;color:var(--muted);margin:0 0 14px}.crumb a{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-block:24px;color:var(--muted);font-size:.9rem}footer nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:8px}
+</style>
+<style>
+article h2{margin:34px 0 10px}article p,article li{max-width:40em}article ol,article ul{padding-inline-start:1.3em}
+.answer{background:#E3F6EA;border-inline-start:5px solid #25D366;border-radius:12px;padding:14px 18px;margin:0 0 26px;font-size:1.08rem;max-width:40em}
+.meta{color:var(--muted);font-size:.9rem;margin:0 0 20px}
+table{border-collapse:collapse;width:100%;margin:14px 0 22px;background:#fff;font-size:.95rem}th,td{border:1px solid var(--line);padding:8px 10px;text-align:right;vertical-align:top}th{background:#E3F6EA}
+.tblwrap{overflow-x:auto}details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0;max-width:40em}summary{font-weight:700;cursor:pointer}
+.cta{margin:34px 0;display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:linear-gradient(135deg,#FFE680 0%,#FFF6CF 100%);border-radius:18px;padding:20px 22px}.cta p{margin:0;font-weight:700;flex:1 1 260px}
+.related{margin-top:30px}.related a{display:block;margin:6px 0}
+</style>
+<link rel="canonical" href="https://mybot247.com/blog/whatsapp-bot-driving-instructors/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="MYBOT247"><meta property="og:locale" content="he_IL">
+<meta property="og:url" content="https://mybot247.com/blog/whatsapp-bot-driving-instructors/"><meta property="og:title" content="בוט וואטסאפ למורי נהיגה: איך לא מפספסים תלמידים ושיעורים כשאתם על ההגה | MYBOT247"><meta property="og:description" content="מורה נהיגה לא יכול לענות להודעות באמצע שיעור. איך מסדרים מענה אוטומטי בוואטסאפ: שאלות סינון, תיאום שיעורים, תזכורות והעברת פנייה מסודרת אליכם."><meta property="og:image" content="https://mybot247.com/og/og-he.jpg"><meta name="theme-color" content="#25D366">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "בוט וואטסאפ למורי נהיגה: איך לא מפספסים תלמידים ושיעורים כשאתם על ההגה", "description": "מורה נהיגה לא יכול לענות להודעות באמצע שיעור. איך מסדרים מענה אוטומטי בוואטסאפ: שאלות סינון, תיאום שיעורים, תזכורות והעברת פנייה מסודרת אליכם.", "inLanguage": "he", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://mybot247.com/blog/whatsapp-bot-driving-instructors/", "author": {"@type": "Organization", "name": "MYBOT247"}, "publisher": {"@type": "Organization", "name": "MYBOT247"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "האם בוט יכול לענות לתלמידים חדשים במקומי?", "acceptedAnswer": {"@type": "Answer", "text": "כן, על מה שהגדרתם מראש: שאלות סינון, מידע כללי ופרטי קשר. הבוט שומר את התשובות ומעביר אליכם פנייה מסודרת. מחיר סופי ואישור שיעור נשארים אצלכם."}}, {"@type": "Question", "name": "אפשר לתאם שיעורים אוטומטית?", "acceptedAnswer": {"@type": "Answer", "text": "בחבילה עם יומן וקביעת תורים (149 ₪ לחודש, לא כולל מע\"מ) אפשר לחבר יומן. מומלץ לבדוק בדמו שהתהליך מתאים לאופן שבו אתם עובדים."}}, {"@type": "Question", "name": "האם הבוט שולח תזכורות לשיעור?", "acceptedAnswer": {"@type": "Answer", "text": "אפשר להגדיר תזכורות, בהתאם לחבילה. כדאי לנסח אותן בקצרה ולכלול אפשרות להודיע על שינוי."}}, {"@type": "Question", "name": "מה קורה כשאני נכנס לשיחה בעצמי?", "acceptedAnswer": {"@type": "Answer", "text": "העוזר הדיגיטלי מפסיק לענות כשבעל העסק נכנס לשיחה, כך שהתלמיד לא מקבל תשובות כפולות."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MYBOT247", "item": "https://mybot247.com/"}, {"@type": "ListItem", "position": 2, "name": "מאמרים", "item": "https://mybot247.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "בוט וואטסאפ למורי נהיגה: איך לא מפספסים תלמידים ושיעורים כשאתם על ההגה", "item": "https://mybot247.com/blog/whatsapp-bot-driving-instructors/"}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="/"><span>MYBOT<b>247</b></span><img src="/favicon.svg" alt="" width="28" height="28"></a><a class="back" href="/">חזרה לאתר</a></div></header>
+<main><div class="wrap"><article>
+<p class="crumb"><a href="/blog/">מאמרים</a> › בוט וואטסאפ למורי נהיגה: איך לא מפספסים תלמידים ושיעורים כשאתם על ההגה</p>
+<h1>בוט וואטסאפ למורי נהיגה: איך לא מפספסים תלמידים ושיעורים כשאתם על ההגה</h1>
+<p class="meta">מאת צוות MYBOT247 · עודכן ב-17.12.2026</p>
+<p class="answer">מורה נהיגה עונה להודעות רק בין שיעורים, ותלמיד פוטנציאלי שפנה לכמה מורים עובר לראשון שענה. בוט וואטסאפ יכול לענות מיד, לשאול כמה שאלות קבועות (אזור, סוג רכב, האם יש כבר תאוריה, מתי נוח), לשמור את הפרטים ולהעביר אליכם פנייה מסודרת. ב-MYBOT247 אפשר להקים עוזר דיגיטלי בחינם, חודש ראשון חינם, בלי כרטיס אשראי.</p>
+<h2>למה מורי נהיגה מפספסים פניות</h2>
+<p>במהלך שיעור המורה לא עונה לטלפון, וזה בדיוק הזמן שבו תלמידים חדשים שולחים הודעה. מי שמחפש מורה פונה לכמה במקביל, ולרוב ממשיך עם מי שענה ראשון ובצורה ברורה. ההודעות הראשונות כמעט תמיד דומות: "כמה עולה שיעור?", "באיזה אזור אתה עובד?", "יש לך מקום השבוע?". אפשר להכין להן מענה קבוע.</p>
+<h2>מה כדאי לשאול בפנייה ראשונה</h2>
+<ul>
+<li><b>אזור:</b> עיר או שכונה שבה התלמיד גר ורוצה להתחיל.</li>
+<li><b>שלב:</b> האם התחיל תאוריה או רישיון, וכמה שיעורים כבר עשה.</li>
+<li><b>גיר:</b> אוטומט או ידני, לפי מה שאתם מלמדים.</li>
+<li><b>זמינות:</b> אילו ימים ושעות נוחים לו.</li>
+<li><b>פרטי קשר:</b> שם וטלפון לחזרה.</li>
+</ul>
+<p>ארבע או חמש שאלות קצרות חוסכות שיחת טלפון ראשונה, ומאפשרות לכם לחזור עם הצעה לשעה מסוימת ולא עם שאלות.</p>
+<h2>שלושה ניסוחים להעתקה</h2>
+<ul>
+<li><b>תגובה ראשונה:</b> "היי, תודה שפנית! אני באמצע שיעור וחוזר אליך בהפסקה. כדי שאחזור עם הצעה: באיזה אזור אתה, באיזה שלב ברישיון, ואילו ימים נוחים לך?"</li>
+<li><b>שאלת מחיר:</b> "מחיר שיעור תלוי באזור ובחבילה. אשמח לדעת מאיפה מתחילים ואחזור אליך עם מחיר מדויק."</li>
+<li><b>תזכורת לשיעור:</b> "היי, תזכורת: מחר בשעה 16:00 יש לנו שיעור. אם צריך להזיז, כתוב לי עד הערב."</li>
+</ul>
+<h2>מה בוט וואטסאפ יכול לעשות</h2>
+<ul>
+<li>לענות מיד גם באמצע שיעור או בסופי שבוע, בניסוח שלכם.</li>
+<li>לשאול את שאלות הסינון ולשמור את התשובות במקום אחד.</li>
+<li>לשלוח תזכורות לפני שיעור כדי לצמצם ביטולים ברגע האחרון (בהתאם לחבילה).</li>
+<li>להעביר אליכם פנייה מסודרת כשהתלמיד השאיר פרטים.</li>
+<li>להפסיק לענות כשאתם נכנסים לשיחה בעצמכם.</li>
+</ul>
+<p>מה שהבוט לא עושה: הוא לא מחליף את ההכרות האישית ולא קובע מחיר שלא הגדרתם. מומלץ להגדיר בו רק מידע שאתם בטוחים בו ולבדוק אותו בדמו לפני שמפעילים מול תלמידים. עוד על הנושא ב<a href="/blog/whatsapp-appointment-reminders/">תזכורות לפגישות בוואטסאפ</a> וב<a href="/blog/whatsapp-price-inquiry/">איך עונים על שאלת מחיר</a>.</p>
+<h2>איך מתחילים בלי להסתבך</h2>
+<p>בחרו מצב אחד: פנייה חדשה שמגיעה כשאתם באמצע שיעור. כתבו את תגובת הפתיחה ואת שאלות הסינון, בדקו על עצמכם בדמו והפעילו. אחרי כמה ימים תראו אילו שאלות חוזרות, ותוסיפו להן תשובות. כך הבוט גדל לפי מה שקורה אצלכם בפועל.</p>
+<h2>כמה זה עולה</h2>
+<p>הקמה בחינם (בלי עלות הקמה), חודש ראשון חינם, בלי כרטיס אשראי. אחר כך 99 ₪ לחודש, או 149 ₪ עם יומן וקביעת תורים (למשל לתיאום שיעורים), לא כולל מע"מ, בלי התחייבות.</p>
+<div class="cta"><p>עוזר שעונה לתלמידים חדשים גם כשאתם באמצע שיעור.</p><a class="btn" href="https://bot.mybot247.com/start/v2?src=blog_driving_instructors">ליצירת הבוט שלי, בחינם</a><a class="btn ghost" href="/demo/">לדמו החינמי</a></div>
+<h2>שאלות ותשובות</h2>
+<details><summary>האם בוט יכול לענות לתלמידים חדשים במקומי?</summary><p>כן, על מה שהגדרתם מראש: שאלות סינון, מידע כללי ופרטי קשר. הבוט שומר את התשובות ומעביר אליכם פנייה מסודרת. מחיר סופי ואישור שיעור נשארים אצלכם.</p></details><details><summary>אפשר לתאם שיעורים אוטומטית?</summary><p>בחבילה עם יומן וקביעת תורים (149 ₪ לחודש, לא כולל מע"מ) אפשר לחבר יומן. מומלץ לבדוק בדמו שהתהליך מתאים לאופן שבו אתם עובדים.</p></details><details><summary>האם הבוט שולח תזכורות לשיעור?</summary><p>אפשר להגדיר תזכורות, בהתאם לחבילה. כדאי לנסח אותן בקצרה ולכלול אפשרות להודיע על שינוי.</p></details><details><summary>מה קורה כשאני נכנס לשיחה בעצמי?</summary><p>העוזר הדיגיטלי מפסיק לענות כשבעל העסק נכנס לשיחה, כך שהתלמיד לא מקבל תשובות כפולות.</p></details>
+<div class="related"><h2>עוד מאמרים</h2><a href="/blog/whatsapp-bot-real-estate-agents/">בוט וואטסאפ למתווכים</a><a href="/blog/whatsapp-appointment-reminders/">תזכורות לפגישות</a><a href="/blog/whatsapp-price-inquiry/">איך עונים על שאלת מחיר</a></div>
+</article></div></main>
+<footer><div class="wrap"><nav><a href="/blog/">מאמרים</a><a href="/help/">מדריכים</a><a href="/privacy.html">מדיניות פרטיות</a><a href="/terms.html">תנאי שימוש</a><a href="/data-deletion.html">מחיקת נתונים</a><a href="/">חזרה לאתר</a></nav><div>© 2026 MYBOT247 · ריינט מדיה בע"מ (RYNET MEDIA LTD), ח.פ. 513973107, מצדה 7, תל אביב-יפו</div></div></footer>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href*='bot.mybot247.com/start'],a[href*='wa.me/'],a[href*='api.whatsapp.com']");if(!a||typeof gtag!=="function")return;var w=/wa\.me|whatsapp\.com/.test(a.href);gtag("event",w?"whatsapp_click":"start_builder_click",{link_url:a.href,page_path:location.pathname,transport_type:"beacon"});});</script>
+</body></html>
